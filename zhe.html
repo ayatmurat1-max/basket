@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Всё про Баскетбол</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 20px;
+      background: lightgray;
+      transition: 0.3s;
+    }
+    h1 {
+      color: black;
+      text-align: center;
+    }
+    section {
+      background: white;
+      padding: 10px;
+      margin-top: 10px;
+      border: 2px solid blue;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    img {
+      width: 200px;
+      height: auto;
+      border: 2px solid blue;
+      border-radius: 6px;
+      display: block;
+      margin: 10px 0;
+      transition: 0.3s;
+    }
+    img:hover {
+      transform: scale(1.05);
+    }
+    iframe {
+      width: 100%;
+      height: 315px;
+      border: 2px solid blue;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 15px;
+      color: gray;
+    }
+    .dark {
+      background: black;
+      color: white;
+    }
+    .dark section {
+      background: dimgray;
+      border-color: cyan;
+    }
+    .dark img {
+      border-color: cyan;
+    }
+
+    .stories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .story-card {
+      background: lightyellow;
+      border: 2px solid blue;
+      border-radius: 6px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .story-text {
+      margin-top: 8px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<h1 style="color: rgb(152, 100, 2); text-align: center;">Баскетбол — новости и игроки</h1>
+
+
+<button id="themeBtn" style="padding: 8px 15px; margin-bottom: 10px; cursor: pointer;">
+  Тёмная тема
+</button>
+
+<p><b>Просмотров страницы:</b> <span id="counter">0</span></p>
+
+<section>
+  <h2>Недавние матчи</h2>
+  <p>Финал NBA 2025: Oklahoma City Thunder победили Indiana Pacers со счётом <b>103–91</b>.</p>
+  <img src="https://i.ebayimg.com/images/g/IFgAAOSwa~pjfUA~/s-l1200.png">
+</section>
+
+<section>
+  <h2>Драфт NBA 2025</h2>
+  <p>1 пик — <b>Cooper Flagg</b> (Dallas Mavericks). 2 пик — <b>Dylan Harper</b> (San Antonio Spurs).</p>
+  <img src="https://cdn.nba.com/manage/2025/05/2025-nba-draft-silver.jpg">
+</section>
+
+<section>
+  <h2>Лучшие игроки</h2>
+  <ul>
+    <li>2025 — Shai Gilgeous-Alexander (MVP)</li>
+    <li>2024 — Nikola Jokić</li>
+    <li>2023 — Joel Embiid</li>
+    <li>2022 — Giannis Antetokounmpo</li>
+    <li>2021 — Stephen Curry</li>
+    <li>2020 — LeBron James</li>
+  </ul>
+  <img src="https://cloudfront-us-east-2.images.arcpublishing.com/reuters/YTE2ORHGVNM4ZDVZFGBSVFHR5A.jpg">
+</section>
+
+<section>
+  <h2>Звёзды NBA</h2>
+  <p><b>LeBron James</b> — рекорд по очкам. <b>Stephen Curry</b> — лидер по трёхочковым броскам.</p>
+  <img src="https://img.championat.com/i/r/y/17240421161684424597.jpg">
+</section>
+
+<section>
+  <h2>Видео с лучших моментов NBA</h2>
+  <iframe width="560" height="315" 
+          src="https://www.youtube.com/embed/CXLM08fZO5o" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+  </iframe>
+</section>
+
+<section>
+  <h2>Кратко про великих игроков</h2>
+  <div class="stories-grid">
+    <div class="story-card">
+      <b>Майкл Джордан</b>
+      <div class="story-text">Майкл Джордан — шестикратный чемпион NBA и легенда Chicago Bulls. Его путь начался с отказа в школьной команде. Через труд и упорство он стал одним из величайших спортсменов в истории.</div>
+    </div>
+    <div class="story-card">
+      <b>Коби Брайант</b>
+      <div class="story-text">Коби Брайант — «Black Mamba», пятикратный чемпион NBA. Его ментальность Mamba стала символом дисциплины, силы духа и постоянного развития.</div>
+    </div>
+    <div class="story-card">
+      <b>Леброн Джеймс</b>
+      <div class="story-text">Леброн Джеймс — четырёхкратный чемпион NBA и лидер по очкам за всю историю лиги.</div>
+    </div>
+    <div class="story-card">
+      <b>Виктор Вембаньяна</b>
+      <div class="story-text">Молодой талантливый форвард, известен ростом и атлетизмом.</div>
+    </div>
+    <div class="story-card">
+      <b>Ламело Болл</b>
+      <div class="story-text">Ламело Болл — перспективный разыгрывающий с отличным видением площадки.</div>
+    </div>
+    <div class="story-card">
+      <b>Кайри Ирвинг</b>
+      <div class="story-text">Кайри Ирвинг — чемпион NBA, мастер трёхочковых и дриблинга.</div>
+    </div>
+    <div class="story-card">
+      <b>Шакил О’Нил</b>
+      <div class="story-text">Шакил О’Нил — легенда центровых, четырёхкратный чемпион NBA.</div>
+    </div>
+    <div class="story-card">
+      <b>Никола Йокич</b>
+      <div class="story-text">Никола Йокич — двукратный MVP, известный пасом и видением игры.</div>
+    </div>
+    <div class="story-card">
+      <b>Джейдон Айви</b>
+      <div class="story-text">Джейдон Айви — молодой защитник с мощной атлетикой и потенциалом.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Баскетбол. Проект сделал Мурат Аят.</p>
+</footer>
+
+<script>
+  const btn = document.getElementById("themeBtn");
+  btn.onclick = () => {
+    document.body.classList.toggle("dark");
+    btn.textContent = document.body.classList.contains("dark") ? "Светлая тема" : "Тёмная тема";
+  };
+
+  let count = localStorage.getItem("views");
+  if (!count) count = 0;
+  count++;
+  localStorage.setItem("views", count);
+  document.getElementById("counter").textContent = count;
+</script>
+
+</body>
+</html>
